@@ -23,7 +23,9 @@
 
 Once you've completed the tasks above, write a couple of paragraphs explaining one thing about the application you might do differently, improve, fix, or otherwise change.
 
-## Submission Details - Zip File with:
+## Submission Details:
 
-**Application** (fixed + extended code). Zip the entire app. **Do not include node_modules!**
-**Explanations** (replace the text in README.md)
+- Push your fixes and feature to the GitHub repo we've created for you via a new branch. Update the README.md with your explanations for each bug fix and the feature addition.
+- When you're ready, send the repo link to [steve@embeddable.com](mailto:steve@embeddable.com) within 3 working days.
+- Wishing you the very best of luck for this step - you’ve done a great job so far and we really appreciate all the time, effort and energy! 👏🏻
+- Note: The Deep Dive is contingent on your submission meeting our technical bar. We'll review and let you know within 2-3 working days.
