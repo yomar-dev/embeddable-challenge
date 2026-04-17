@@ -14,6 +14,7 @@ ChartJS.register(
   CategoryScale,
   LinearScale,
   PointElement,
+  LineElement,
   Title,
   Tooltip,
   Legend,
@@ -41,7 +42,7 @@ export default function LineChart({ results }: Props) {
     datasets: [
       {
         label: 'Orders',
-        data: results.map((d) => d.orders * -100),
+        data: results.map((d) => d.orders),
         borderColor: 'rgba(75, 192, 192, 1)',
         backgroundColor: 'rgba(75, 192, 192, 0.2)',
         pointRadius: 4,
